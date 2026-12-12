@@ -7,7 +7,7 @@
 <p align="center">Listen live from Cairo or tune in to your favorite Quran reciter.</p>
 <p align="center">
   <a href="https://moamendaif.github.io/apps/asl-al-tilawa/">Explore the app</a> &nbsp; · &nbsp;
-  <a href="https://raw.githubusercontent.com/moamendaif/Asl-Al-Tilawa/main/media/Asl-Al-Tilawa.mp4">Watch the 36-second film</a> &nbsp; · &nbsp;
+  <a href="https://moamendaif.github.io/assets/apps/asl-al-tilawa/Asl-Al-Tilawa.mp4">Watch the 36-second film</a> &nbsp; · &nbsp;
   <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/latest">Download</a>
 </p>
 
