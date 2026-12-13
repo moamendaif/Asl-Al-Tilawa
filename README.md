@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-mac-1.21.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-arm64.exe"><b>↓ Windows ARM64</b></a>
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-mac-1.22.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-arm64.exe"><b>↓ Windows ARM64</b></a>
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -32,17 +32,17 @@
 
 ## Install
 
-Choose your download for **Asl Al-Tilawa 1.21**. The installer contains the player. You choose which recordings to save on your computer.
+Choose your download for **Asl Al-Tilawa 1.22**. The installer contains the player. You choose which recordings to save on your computer.
 
 | Your computer | Installer | Size |
 |:---|:---|---:|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-mac-1.21.dmg) | 3.9 MB |
-| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-x64.exe) | 124 MB |
-| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.21/asl-altilawa-setup-1.21.0-arm64.exe) | 118 MB |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-mac-1.22.dmg) | 3.8 MB |
+| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-x64.exe) | 124 MB |
+| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-arm64.exe) | 118 MB |
 
 ### Mac
 
-1. Open **asl-altilawa-mac-1.21.dmg**.
+1. Open **asl-altilawa-mac-1.22.dmg**.
 2. Drag **أصل التلاوة** onto the **Applications** folder. Eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -148,17 +148,17 @@ Open the folder containing your download in Terminal or PowerShell. Run the line
 **Mac · Terminal**
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.21.dmg
+shasum -a 256 asl-altilawa-mac-1.22.dmg
 ```
 
 **Windows · PowerShell** · [Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
 
 ```powershell
-Get-FileHash .\asl-altilawa-setup-1.21.0-x64.exe -Algorithm SHA256
-Get-FileHash .\asl-altilawa-setup-1.21.0-arm64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.22.0-x64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.22.0-arm64.exe -Algorithm SHA256
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [1.21 release page](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.21). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the [1.22 release page](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.22). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
@@ -169,6 +169,8 @@ Compare the full result with the **SHA-256** entry for the same filename on the 
 - **Uninstall on Windows** · Open **Settings → Apps → Installed apps**, find **أصل التلاوة** and select **Uninstall**.
 
 ## Support
+
+Open **Support** in the sidebar to visit the support page, copy the app link or suggest a feature. Suggestions open a public GitHub form after a warning. You can cancel before opening GitHub. Only you can submit the form.
 
 [Report a problem](https://github.com/moamendaif/Asl-Al-Tilawa/issues/new) with your operating system, app version and the steps that led to it. For audio issues, include the station or the reciter and surah. Please leave personal information out of public reports.
 
