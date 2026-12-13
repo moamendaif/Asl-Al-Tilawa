@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-mac-1.22.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-arm64.exe"><b>↓ Windows ARM64</b></a>
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-arm64.exe"><b>↓ Windows ARM64</b></a>
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -32,13 +32,13 @@
 
 ## Install
 
-Choose your download for **Asl Al-Tilawa 1.22**. The installer contains the player. You choose which recordings to save on your computer.
+**Windows 1.22.1** moves the Arabic wordmark below the window controls. **Mac 1.22** is unchanged. The installer contains the player. You choose which recordings to save on your computer.
 
 | Your computer | Installer | Size |
 |:---|:---|---:|
 | Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-mac-1.22.dmg) | 3.8 MB |
-| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-x64.exe) | 124 MB |
-| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22/asl-altilawa-setup-1.22.0-arm64.exe) | 118 MB |
+| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-x64.exe) | 124 MB |
+| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.22.1/asl-altilawa-setup-1.22.1-arm64.exe) | 118 MB |
 
 ### Mac
 
@@ -154,16 +154,16 @@ shasum -a 256 asl-altilawa-mac-1.22.dmg
 **Windows · PowerShell** · [Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
 
 ```powershell
-Get-FileHash .\asl-altilawa-setup-1.22.0-x64.exe -Algorithm SHA256
-Get-FileHash .\asl-altilawa-setup-1.22.0-arm64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.22.1-x64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.22.1-arm64.exe -Algorithm SHA256
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [1.22 release page](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.22). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the release page for [Windows 1.22.1](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.22.1) or [Mac 1.22](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.22). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
 
-- **Update** · Check [the latest release](https://github.com/moamendaif/Asl-Al-Tilawa/releases/latest) for a newer version. Quit the app before installing it.
+- **Update** · Check [the downloads above](#install) for the latest version for your platform. Quit the app before installing it.
 - **Remove downloaded audio** · If you want to clear saved recordings, remove them in **Library → Downloads** before uninstalling.
 - **Uninstall on Mac** · Quit the app and move **أصل التلاوة** from Applications to the Trash.
 - **Uninstall on Windows** · Open **Settings → Apps → Installed apps**, find **أصل التلاوة** and select **Uninstall**.
