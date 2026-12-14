@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-mac-1.23.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-setup-1.23.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-setup-1.23.0-arm64.exe"><b>↓ Windows ARM64</b></a>
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-mac-1.24.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-arm64.exe"><b>↓ Windows ARM64</b></a>
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -32,17 +32,17 @@
 
 ## Install
 
-**Version 1.23** adds automatic updates to Mac and Windows. If you have an earlier version, install this release manually once to enable them. The installer contains the player. You choose which recordings to save on your computer.
+**Version 1.24** brings back the earlier Support page. If you have 1.23, it updates automatically. Earlier versions need one manual installation to enable automatic updates. The installer contains the player. You choose which recordings to save on your computer.
 
 | Your computer | Installer | Size |
 |:---|:---|---:|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-mac-1.23.dmg) | 4.7 MB |
-| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-setup-1.23.0-x64.exe) | 124 MB |
-| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.23/asl-altilawa-setup-1.23.0-arm64.exe) | 118 MB |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-mac-1.24.dmg) | 4.8 MB |
+| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-x64.exe) | 124 MB |
+| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.24/asl-altilawa-setup-1.24.0-arm64.exe) | 118 MB |
 
 ### Mac
 
-1. Open **asl-altilawa-mac-1.23.dmg**.
+1. Open **asl-altilawa-mac-1.24.dmg**.
 2. Drag **أصل التلاوة** onto the **Applications** folder. Eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -148,22 +148,22 @@ Open the folder containing your download in Terminal or PowerShell. Run the line
 **Mac · Terminal**
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.23.dmg
+shasum -a 256 asl-altilawa-mac-1.24.dmg
 ```
 
 **Windows · PowerShell** · [Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
 
 ```powershell
-Get-FileHash .\asl-altilawa-setup-1.23.0-x64.exe -Algorithm SHA256
-Get-FileHash .\asl-altilawa-setup-1.23.0-arm64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.24.0-x64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.24.0-arm64.exe -Algorithm SHA256
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the release page for [Mac and Windows 1.23](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.23). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the release page for [Mac and Windows 1.24](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.24). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
 
-- **First upgrade from 1.22.1 or earlier** · Quit the app, then [install 1.23](#install) once.
+- **First upgrade from 1.22.1 or earlier** · Quit the app, then [install 1.24](#install) once.
 - **Automatic updates** · Enabled by default. The app checks GitHub at launch and hourly while running. It verifies signed update information and downloads the matching release in the background. Quit when you finish listening to let the update install. Your system may ask for permission.
 - **Manual updates** · Open **Settings → App updates**, turn off automatic updates and choose **Check now**. On Windows, choose **Install and restart** once the download is ready. On Mac, follow the update window. You can also check manually while automatic updates are on.
 - **Remove downloaded audio** · If you want to clear saved recordings, remove them in **Library → Downloads** before uninstalling.
@@ -172,7 +172,7 @@ Compare the full result with the **SHA-256** entry for the same filename on the 
 
 ## Support
 
-Open **Support** in the sidebar to visit the support page, copy the app link or suggest a feature. Suggestions open a public GitHub form after a warning. You can cancel before opening GitHub. Only you can submit the form.
+Open **Support** in the sidebar to see the one-time and yearly support options and where support goes. Payments aren’t available in the desktop apps yet. To support the project now, use the [support page](https://moamendaif.github.io/support/).
 
 [Report a problem](https://github.com/moamendaif/Asl-Al-Tilawa/issues/new) with your operating system, app version and the steps that led to it. For audio issues, include the station or the reciter and surah. Please leave personal information out of public reports.
 
