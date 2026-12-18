@@ -42,29 +42,59 @@
 
 ### Mac
 
-1. Open **asl-altilawa-mac-1.25.dmg**.
-2. Drag **أصل التلاوة** onto the **Applications** folder. Eject the disk image.
+1. Download **[asl-altilawa-mac-1.25.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg)** and open it.
+2. Drag **أصل التلاوة** onto the **Applications** folder, then eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
+#### The first time you open it: “Apple could not verify…”
+
+أصل التلاوة is free and doesn’t come from the App Store, so it isn’t notarized by Apple. The first time you open it, macOS shows a message such as **“أصل التلاوة” Not Opened** or **“أصل التلاوة” can’t be opened because Apple cannot check it for malicious software**. This is expected. You allow the app once, and macOS remembers your choice.
+
+1. In that message, click **Done** (or **OK**). Don’t click **Move to Trash**.
+2. Open the **Apple menu → System Settings → Privacy & Security**.
+3. Scroll down to **Security**. You’ll see **“أصل التلاوة” was blocked to protect your Mac** (or *was blocked from use because it is not from an identified developer*). Click **Open Anyway**.
+   The button only appears for about an hour after you try to open the app. If you don’t see it, double-click the app in Applications again, then come back here.
+4. Enter your Mac password or use Touch ID when asked.
+5. One more message appears. Click **Open Anyway** (or **Open**). The app starts, and from now on it opens normally with a double-click.
+
 <details>
-<summary><b>What if macOS can’t verify the developer?</b></summary>
+<summary><b>What if macOS says the app “is damaged and can’t be opened”?</b></summary>
 
-This version hasn’t been notarized by Apple. Check that you downloaded it from this release and [verify the file](#verify-your-download). If you trust the app, open **System Settings → Privacy & Security** after the first launch attempt. Find **أصل التلاوة**, click **Open Anyway** and confirm. If macOS reports malware or a damaged app, stop and [report the problem](#support).
+When you download from this page, this message usually comes from the download tag that macOS adds to the app, not from a broken file. To clear the tag:
 
-[Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445)
+1. Make sure **أصل التلاوة** is already in **Applications**.
+2. Open **Terminal**: press <kbd>⌘</kbd> + <kbd>Space</kbd>, type **Terminal** and press **Return**.
+3. Type `xattr -cr ` (with a space at the end), drag **أصل التلاوة** from Applications into the Terminal window, and press **Return**. The line looks like this:
+   ```sh
+   xattr -cr "/Applications/أصل التلاوة.app"
+   ```
+4. Close Terminal and open the app again. If the “Apple could not verify” message appears, follow the steps above.
+
+If macOS says the app **contains malware**, don’t open it. Move it to the Trash and report the problem.
+
+You can also [verify your download](#verify-your-download) before opening it. · [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445)
 </details>
 
 ### Windows
 
-1. Open **Settings → System → About**. Under **System type**, look for *x64-based processor* or *ARM-based processor* and choose the matching installer above.
-2. Open the downloaded **.exe** and follow the setup prompts. The installer chooses the destination folder for you.
-3. Open **أصل التلاوة** from the Start menu or use the desktop shortcut.
+1. Check which installer you need: open **Settings → System → About** and look at **System type**. *x64-based processor* → **Windows x64**. *ARM-based processor* → **Windows ARM64**.
+2. Download the matching installer from the [table above](#install).
+3. **If your browser warns about the download.** The installer is new and isn’t signed with a paid certificate, so the browser may hold it back:
+   - **Microsoft Edge** says it *isn’t commonly downloaded*. Point to the download, click **…** (More actions) and choose **Keep**. If you see **Show more**, click it, then **Keep anyway**.
+   - **Google Chrome** says it’s *suspicious* or *may be dangerous*. In the downloads list, click **Keep** or **Download suspicious file**.
+4. Open the downloaded **.exe** file.
+5. **If Windows shows “Windows protected your PC”.** This blue window from Microsoft Defender SmartScreen appears for new apps and has only a **Don’t run** button at first. Click **More info**, check that the app name matches, then click **Run anyway**.
+6. **If Windows asks “Do you want to allow this app to make changes to your device?”**, click **Yes**.
+7. Follow the setup prompts. The installer chooses the destination folder for you.
+8. Open **أصل التلاوة** from the Start menu or the desktop shortcut.
 
 <details>
-<summary><b>What if Windows shows an unknown publisher?</b></summary>
+<summary><b>What if Windows says “Smart App Control blocked an app” or “Part of this app has been blocked”?</b></summary>
 
-The Windows installers are unsigned. [Check the file](#verify-your-download) against the release before you decide whether to continue. If Windows reports a threat, the file differs, or your organization blocks installation, stop and contact support.
+Smart App Control is a Windows 11 security feature that blocks every app without a paid signature, and it has no **Run anyway** button. The only way to install is to turn it off: open **Start → Windows Security → App & browser control → Smart App Control settings** and choose **Off**, then run the installer again. On some Windows versions you can’t turn Smart App Control back on without resetting Windows, so decide whether that suits you first.
 </details>
+
+If Windows Security or your antivirus reports a **threat**, or your organization blocks installation, stop and [check the file](#verify-your-download) or contact support.
 
 > **Switch to English** · Click the gear icon, find **اللغة / Language** and choose **English**. On Mac, quit and reopen the app to finish the change.
 
