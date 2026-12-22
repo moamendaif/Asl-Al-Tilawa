@@ -11,8 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-arm64.exe"><b>↓ Windows ARM64</b></a>
+  <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>Get it from Microsoft Store</b></a>
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -27,18 +26,21 @@
   <img src="media/02-radio.gif" width="100%" alt="Tune in to Al-Minshawi and choose a new starting point."><br>
   <img src="media/03-player.jpg" width="100%" alt="Listen to Al-Fatihah by Al-Husary at normal speed, 1.25× or 1.5×."><br>
   <img src="media/04-library.gif" width="100%" alt="Save Al-Fatihah and find it in your library for offline listening."><br>
-  <img src="media/05-platforms.jpg" width="100%" alt="Available now on Mac and Windows.">
+  <img src="media/05-platforms.jpg" width="100%" alt="Available now on Mac and Windows. The Mac version is on GitHub and the Windows version is on Microsoft Store.">
 </p>
 
 ## Install
 
-**Version 1.26 for Mac and 1.25.1 for Windows**: **Makkah Radio** now plays the Saudi Quran TV channel itself, the same as on television (audio only, light on data). Version 1.25 added **Makkah Radio** and **Madinah Radio** and a new Radio page. If you have 1.23 or later, the update arrives automatically. The installer contains the player. You choose which recordings to save on your computer.
+**Mac: version 1.26.** **Makkah Radio** now plays the Saudi Quran TV channel itself, the same as on television (audio only, light on data). If you have 1.23 or later, the update arrives automatically.
 
-| Your computer | Installer | Size |
-|:---|:---|---:|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg) | 4.7 MB |
-| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-x64.exe) | 125 MB |
-| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-arm64.exe) | 119 MB |
+**Windows: on Microsoft Store.** The Windows app is now published officially on [Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS), which installs it and keeps it up to date.
+
+The installer contains the player. You choose which recordings to save on your computer.
+
+| Your computer | Where to get it |
+|:---|:---|
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg) (4.7 MB) |
+| Windows PC, Intel, AMD or Arm (64-bit) | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9NB6DBM5FPZS) |
 
 ### Mac
 
@@ -77,24 +79,27 @@ You can also [verify your download](#verify-your-download) before opening it. ·
 
 ### Windows
 
-1. Check which installer you need: open **Settings → System → About** and look at **System type**. *x64-based processor* → **Windows x64**. *ARM-based processor* → **Windows ARM64**.
-2. Download the matching installer from the [table above](#install).
-3. **If your browser warns about the download.** The installer is new and isn’t signed with a paid certificate, so the browser may hold it back:
-   - **Microsoft Edge** says it *isn’t commonly downloaded*. Point to the download, click **…** (More actions) and choose **Keep**. If you see **Show more**, click it, then **Keep anyway**.
-   - **Google Chrome** says it’s *suspicious* or *may be dangerous*. In the downloads list, click **Keep** or **Download suspicious file**.
-4. Open the downloaded **.exe** file.
-5. **If Windows shows “Windows protected your PC”.** This blue window from Microsoft Defender SmartScreen appears for new apps and has only a **Don’t run** button at first. Click **More info**, check that the app name matches, then click **Run anyway**.
-6. **If Windows asks “Do you want to allow this app to make changes to your device?”**, click **Yes**.
-7. Follow the setup prompts. The installer chooses the destination folder for you.
-8. Open **أصل التلاوة** from the Start menu or the desktop shortcut.
+1. Open **[Asl Al-Tilawa on Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS)**. You can also open the **Microsoft Store** app from the Start menu and search for **Asl Al-Tilawa** or **أصل التلاوة**. The publisher is **Moamen Daif**.
+2. On the web page, click the install button, and allow the browser to open **Microsoft Store** if it asks. In the Store app, click **Get** or **Install**. The app is free.
+3. Wait for the download to finish, then click **Open**. Later, open **أصل التلاوة** from the Start menu.
+
+The Store picks the right version for your processor. The app is checked and signed by Microsoft, so you don’t need to allow it in the browser or in SmartScreen.
 
 <details>
-<summary><b>What if Windows says “Smart App Control blocked an app” or “Part of this app has been blocked”?</b></summary>
+<summary><b>What if the Store page doesn’t open or the install doesn’t start?</b></summary>
 
-Smart App Control is a Windows 11 security feature that blocks every app without a paid signature, and it has no **Run anyway** button. The only way to install is to turn it off: open **Start → Windows Security → App & browser control → Smart App Control settings** and choose **Off**, then run the installer again. On some Windows versions you can’t turn Smart App Control back on without resetting Windows, so decide whether that suits you first.
+- Open **Microsoft Store** from the Start menu, go to **Downloads** (or **Library**) and check for updates, then try again.
+- If the Store asks you to sign in, use your Microsoft account.
+- On a work or school computer, the Store may be turned off. Ask the person who manages the computer.
 </details>
 
-If Windows Security or your antivirus reports a **threat**, or your organization blocks installation, stop and [check the file](#verify-your-download) or contact support.
+<details>
+<summary><b>I installed the Windows version from GitHub before. What should I do?</b></summary>
+
+New Windows versions come out on Microsoft Store only. Install the app from the Store, open it and check your favorites and downloads. Then remove the old copy from **Settings → Apps → Installed apps**. If a download is missing, save it again from the reciter’s page.
+</details>
+
+> **Requirements:** Windows 11, 64-bit, on an Intel, AMD or Arm PC. The Store also offers it for Windows 10 version 1809 or later, where it hasn’t been tested yet.
 
 > **Switch to English** · Click the gear icon, find **اللغة / Language** and choose **English**. On Mac, quit and reopen the app to finish the change.
 
@@ -166,26 +171,17 @@ Open **Library → Downloads**, select a reciter and check the saved recordings.
 
 ## Privacy
 
-You can listen without an account. Favorites, listening time and downloaded audio stay on your computer. The app connects to online services for streams, recordings, schedule updates and the listener count. Update checks contact GitHub for release information and installers. While you listen, the counter receives a random session identifier and a separate daily identifier.
+You can listen without an account. Favorites, listening time and downloaded audio stay on your computer. The app connects to online services for streams, recordings, schedule updates and the listener count. On Mac, update checks contact GitHub for release information and installers. On Windows, Microsoft Store handles updates. While you listen, the counter receives a random session identifier and a separate daily identifier.
 
 ## Verify your download
 
 <details>
-<summary><b>Check a Mac or Windows installer against the published SHA-256 value</b></summary>
+<summary><b>Check the Mac download against the published SHA-256 value</b></summary>
 
-Open the folder containing your download in Terminal or PowerShell. Run the line for your file.
-
-**Mac · Terminal**
+Open the folder containing your download in Terminal and run this line:
 
 ```sh
 shasum -a 256 asl-altilawa-mac-1.26.dmg
-```
-
-**Windows · PowerShell** · [Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
-
-```powershell
-Get-FileHash .\asl-altilawa-setup-1.25.1-x64.exe -Algorithm SHA256
-Get-FileHash .\asl-altilawa-setup-1.25.1-arm64.exe -Algorithm SHA256
 ```
 
 Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.26](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.26). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
@@ -193,9 +189,10 @@ Compare the full result with the **SHA-256** entry for the same filename on the 
 
 ## Updates and removal
 
-- **Manual upgrade** · If your Mac app won’t open, or you use 1.22.1 or earlier on either platform, quit the app and [install the latest version](#install) once. On Mac, choose **Replace** when prompted.
-- **Automatic updates** · Enabled by default. The app checks GitHub at launch and hourly while running. It verifies signed update information and downloads the matching release in the background. Quit when you finish listening to let the update install. Your system may ask for permission.
-- **Manual updates** · Open **Settings → App updates**, turn off automatic updates and choose **Check now**. On Windows, choose **Install and restart** once the download is ready. On Mac, follow the update window. You can also check manually while automatic updates are on.
+- **Windows** · Microsoft Store updates the app for you. To check right away, open **Microsoft Store → Downloads** (or **Library**) and check for updates.
+- **Mac, automatic updates** · Enabled by default. The app checks GitHub at launch and hourly while running. It verifies signed update information and downloads the matching release in the background. Quit when you finish listening to let the update install. Your system may ask for permission.
+- **Mac, manual updates** · Open **Settings → App updates**, turn off automatic updates and choose **Check now**, then follow the update window. You can also check manually while automatic updates are on.
+- **Mac, manual upgrade** · If the app won’t open, or you use 1.22.1 or earlier, quit it and [install the latest version](#install) once. Choose **Replace** when prompted.
 - **Remove downloaded audio** · If you want to clear saved recordings, remove them in **Library → Downloads** before uninstalling.
 - **Uninstall on Mac** · Quit the app and move **أصل التلاوة** from Applications to the Trash.
 - **Uninstall on Windows** · Open **Settings → Apps → Installed apps**, find **أصل التلاوة** and select **Uninstall**.
