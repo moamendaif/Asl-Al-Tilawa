@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-arm64.exe"><b>↓ Windows ARM64</b></a>
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-x64.exe"><b>↓ Windows x64</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-arm64.exe"><b>↓ Windows ARM64</b></a>
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -32,17 +32,17 @@
 
 ## Install
 
-**Version 1.25** adds two live radios, **Makkah Radio** from Al-Masjid Al-Haram and **Madinah Radio** from the Prophet's Mosque (audio only, light on data), and a new Radio page. If you have 1.23 or later, the update arrives automatically. The installer contains the player. You choose which recordings to save on your computer.
+**Version 1.26 for Mac and 1.25.1 for Windows**: **Makkah Radio** now plays the Saudi Quran TV channel itself, the same as on television (audio only, light on data). Version 1.25 added **Makkah Radio** and **Madinah Radio** and a new Radio page. If you have 1.23 or later, the update arrives automatically. The installer contains the player. You choose which recordings to save on your computer.
 
 | Your computer | Installer | Size |
 |:---|:---|---:|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg) | 4.7 MB |
-| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-x64.exe) | 125 MB |
-| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-setup-1.25.0-arm64.exe) | 119 MB |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg) | 4.7 MB |
+| Windows on Intel or AMD, 64-bit | [**Download for Windows x64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-x64.exe) | 125 MB |
+| Windows on Arm, 64-bit | [**Download for Windows ARM64**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-setup-1.25.1-arm64.exe) | 119 MB |
 
 ### Mac
 
-1. Download **[asl-altilawa-mac-1.25.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.25/asl-altilawa-mac-1.25.dmg)** and open it.
+1. Download **[asl-altilawa-mac-1.26.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg)** and open it.
 2. Drag **أصل التلاوة** onto the **Applications** folder, then eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -178,17 +178,17 @@ Open the folder containing your download in Terminal or PowerShell. Run the line
 **Mac · Terminal**
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.25.dmg
+shasum -a 256 asl-altilawa-mac-1.26.dmg
 ```
 
 **Windows · PowerShell** · [Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
 
 ```powershell
-Get-FileHash .\asl-altilawa-setup-1.25.0-x64.exe -Algorithm SHA256
-Get-FileHash .\asl-altilawa-setup-1.25.0-arm64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.25.1-x64.exe -Algorithm SHA256
+Get-FileHash .\asl-altilawa-setup-1.25.1-arm64.exe -Algorithm SHA256
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.25](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.25). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.26](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.26). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
