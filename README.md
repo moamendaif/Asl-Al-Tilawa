@@ -10,8 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>Get it from Microsoft Store</b></a>
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.27/asl-altilawa-mac-1.27.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>↓ Windows: get it from Microsoft Store</b></a>
+</p>
+<p align="center">
+  <b>On Windows?</b> The app is always on <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>Microsoft Store</b></a>. New Windows versions come out there only, and there is no Windows file to download from GitHub.<br>
+  <b>نسخة الويندوز</b> موجودة دايمًا على <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>Microsoft Store</b></a>، نزّلها من هناك.
 </p>
 <p align="center">
   <a href="#install">Install</a> &nbsp; · &nbsp;
@@ -31,7 +35,7 @@
 
 ## Install
 
-**Mac: version 1.26.** **Makkah Radio** now plays the Saudi Quran TV channel itself, the same as on television (audio only, light on data). If you have 1.23 or later, the update arrives automatically.
+**Mac: version 1.27.** Bug fixes and improvements. If you have 1.23 or later, the update arrives automatically.
 
 **Windows: on Microsoft Store.** The Windows app is now published officially on [Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS), which installs it and keeps it up to date.
 
@@ -39,12 +43,12 @@ The installer contains the player. You choose which recordings to save on your c
 
 | Your computer | Where to get it |
 |:---|:---|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg) (4.7 MB) |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.27/asl-altilawa-mac-1.27.dmg) (4.7 MB) |
 | Windows PC, Intel, AMD or Arm (64-bit) | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9NB6DBM5FPZS) |
 
 ### Mac
 
-1. Download **[asl-altilawa-mac-1.26.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.26/asl-altilawa-mac-1.26.dmg)** and open it.
+1. Download **[asl-altilawa-mac-1.27.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.27/asl-altilawa-mac-1.27.dmg)** and open it.
 2. Drag **أصل التلاوة** onto the **Applications** folder, then eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -181,10 +185,10 @@ You can listen without an account. Favorites, listening time and downloaded audi
 Open the folder containing your download in Terminal and run this line:
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.26.dmg
+shasum -a 256 asl-altilawa-mac-1.27.dmg
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.26](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.26). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.27](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.27). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
