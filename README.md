@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.28/asl-altilawa-mac-1.28.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
   <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>↓ Windows: get it from Microsoft Store</b></a>
 </p>
 <p align="center">
@@ -35,7 +35,7 @@
 
 ## Install
 
-**Mac: version 1.28.** Bug fixes and improvements. If you have 1.23 or later, the update arrives automatically.
+**Mac: version 1.29.** Bug fixes and improvements. If you have 1.23 or later, the update arrives automatically.
 
 **Windows: on Microsoft Store.** The Windows app is now published officially on [Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS), which installs it and keeps it up to date.
 
@@ -43,12 +43,12 @@ The installer contains the player. You choose which recordings to save on your c
 
 | Your computer | Where to get it |
 |:---|:---|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.28/asl-altilawa-mac-1.28.dmg) (4.8 MB) |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg) (6.7 MB) |
 | Windows PC, Intel, AMD or Arm (64-bit) | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9NB6DBM5FPZS) |
 
 ### Mac
 
-1. Download **[asl-altilawa-mac-1.28.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.28/asl-altilawa-mac-1.28.dmg)** and open it.
+1. Download **[asl-altilawa-mac-1.29.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg)** and open it.
 2. Drag **أصل التلاوة** onto the **Applications** folder, then eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -109,14 +109,17 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 
 ## How to use
 
-### Three ways to listen
+### Ways to listen
 
 | I want to… | Start here | What happens |
 |:---|:---|:---|
 | Hear what’s on air now | **Radio → Cairo** | Join the live broadcast. Select **Today’s schedule** to see what’s on now and what follows, in Cairo time. |
 | Listen to one reciter continuously | **Radio →** turn the dial to a reciter | The station starts at a random point and continues in Quran order. **New place** changes the starting point and keeps the same voice. |
 | Hear a rare live recital | **Concerts →** choose a reciter **→** select a recital | More than 250 concerts by 15 reciters, with the place and year where they are known. Most of them stream from the [Internet Archive](https://archive.org), which can take a few seconds to start. |
+| Hear ibtihalat | **Ibtihalat →** choose a munshid **→** select one (on Mac) | Recordings by eight of the best-known munshids of Egyptian Radio. |
 | Start a particular surah from the beginning | **Mushafs →** choose a reciter **→** select a surah | You control the playback position and speed. Choose **Normal**, **1.25×** or **1.5×** in the player. |
+
+**One click plays, the next click opens (on Mac).** Click a reciter once and his station starts. Click him again while it plays and his page opens, with all of his surahs, concerts or ibtihalat.
 
 ### Try it with Al-Fatihah
 
@@ -139,9 +142,10 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 | Open the full player | <kbd>⇧</kbd> + <kbd>⌘</kbd> + <kbd>P</kbd> | Click the title in the bottom bar |
 | Close the full player | Click the down arrow | <kbd>Esc</kbd> |
 | Open Radio | <kbd>⌘</kbd> + <kbd>1</kbd> | Select **Radio** in the sidebar |
-| Browse concerts | <kbd>⌘</kbd> + <kbd>2</kbd> | Not in the Windows version yet |
-| Browse reciters | <kbd>⌘</kbd> + <kbd>3</kbd> | Select **Mushafs** in the sidebar |
-| Open your library | <kbd>⌘</kbd> + <kbd>4</kbd> | Select **Library** in the sidebar |
+| Browse reciters | <kbd>⌘</kbd> + <kbd>2</kbd> | Select **Mushafs** in the sidebar |
+| Browse concerts | <kbd>⌘</kbd> + <kbd>3</kbd> | Select **Concerts** in the sidebar, where your version has it |
+| Browse ibtihalat | <kbd>⌘</kbd> + <kbd>4</kbd> | Select **Ibtihalat** in the sidebar, where your version has it |
+| Open your library | <kbd>⌘</kbd> + <kbd>5</kbd> | Select **Library** in the sidebar |
 
 ## FAQ
 
@@ -187,10 +191,10 @@ You can listen without an account. Favorites, listening time and downloaded audi
 Open the folder containing your download in Terminal and run this line:
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.28.dmg
+shasum -a 256 asl-altilawa-mac-1.29.dmg
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.28](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.28). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.29](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.29). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
