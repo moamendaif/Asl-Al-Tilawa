@@ -5,7 +5,7 @@
 <h1 align="center">Asl Al-Tilawa &nbsp;·&nbsp; أصل التلاوة</h1>
 
 <p align="center">
-  <b>Listen live from Cairo, Makkah and Madinah, tune in to one reciter or choose a surah to keep offline.</b><br>
+  <b>Live radio from Cairo, Makkah and Madinah, 30 reciters, rare Quran concerts and ibtihalat, online or offline.</b><br>
   <sub>Free for Mac and Windows &nbsp; · &nbsp; Arabic and English &nbsp; · &nbsp; No account required</sub>
 </p>
 
@@ -18,6 +18,7 @@
   <b>نسخة الويندوز</b> موجودة دايمًا على <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>Microsoft Store</b></a>، نزّلها من هناك.
 </p>
 <p align="center">
+  <a href="#whats-new">What’s new</a> &nbsp; · &nbsp;
   <a href="#install">Install</a> &nbsp; · &nbsp;
   <a href="#how-to-use">How to use</a> &nbsp; · &nbsp;
   <a href="#controls-and-shortcuts">Shortcuts</a> &nbsp; · &nbsp;
@@ -26,16 +27,31 @@
 </p>
 
 <p align="center">
-  <img src="media/01-cairo.jpg" width="100%" alt="Cairo Quran Radio with a sample program schedule in Cairo time."><br>
+  <img src="media/01-cairo.jpg" width="100%" alt="Cairo Quran Radio with the day’s programs in Cairo time, and the live radios of Cairo, Makkah and Madinah."><br>
   <img src="media/02-radio.gif" width="100%" alt="Tune in to Al-Minshawi and choose a new starting point."><br>
-  <img src="media/03-player.jpg" width="100%" alt="Listen to Al-Fatihah by Al-Husary at normal speed, 1.25× or 1.5×."><br>
-  <img src="media/04-library.gif" width="100%" alt="Save Al-Fatihah and find it in your library for offline listening."><br>
-  <img src="media/05-platforms.jpg" width="100%" alt="Available now on Mac and Windows. The Mac version is on GitHub and the Windows version is on Microsoft Store.">
+  <img src="media/03-mushafs.jpg" width="100%" alt="Murattal Mushafs by 30 reciters, each with a color and pattern. A red badge marks the five original editions."><br>
+  <img src="media/04-concerts.jpg" width="100%" alt="Quran Concerts: more than 250 rare live recitals by 15 reciters."><br>
+  <img src="media/05-ibtihalat.jpg" width="100%" alt="Ibtihalat: more than 150 recordings by eight munshids of Egyptian Radio."><br>
+  <img src="media/06-reminders.jpg" width="100%" alt="Press the bell beside a Cairo Radio program to be reminded once or every time it is on."><br>
+  <img src="media/07-player.jpg" width="100%" alt="Listen to Al-Fatihah by Al-Husary at normal speed, 1.25× or 1.5×."><br>
+  <img src="media/08-library.gif" width="100%" alt="Save Al-Fatihah and find it in your library for offline listening."><br>
+  <img src="media/09-platforms.jpg" width="100%" alt="Available now on Mac and Windows. The Mac version is on GitHub and the Windows version is on Microsoft Store.">
 </p>
+
+## What’s new
+
+- **New icons.** Every reciter has a color and a pattern of their own. A red badge marks the five Mushafs in original editions.
+- **Murattal Mushafs.** 30 reciters, 18 of them new.
+- **Quran Concerts.** More than 250 rare live recitals by 15 reciters, in a section of their own.
+- **Ibtihalat.** More than 150 recordings by eight of the best-known munshids of Egyptian Radio.
+- **Program reminders.** Press the bell beside a program in the Cairo Radio schedule, and the app reminds you when it starts.
+- **A new home page.** Radios, Mushafs, concerts and ibtihalat, each in its own row, with today’s programs.
+
+These are in the Mac version now. They reach Windows with the next update on Microsoft Store.
 
 ## Install
 
-**Mac: version 1.29.** Bug fixes and improvements. If you have 1.23 or later, the update arrives automatically.
+**Mac: version 1.29.** It includes everything in [What’s new](#whats-new). If you have 1.23 or later, the update arrives automatically.
 
 **Windows: on Microsoft Store.** The Windows app is now published officially on [Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS), which installs it and keeps it up to date.
 
@@ -113,17 +129,18 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 
 | I want to… | Start here | What happens |
 |:---|:---|:---|
-| Hear what’s on air now | **Radio → Cairo** | Join the live broadcast. Select **Today’s schedule** to see what’s on now and what follows, in Cairo time. |
-| Listen to one reciter continuously | **Radio →** turn the dial to a reciter | The station starts at a random point and continues in Quran order. **New place** changes the starting point and keeps the same voice. |
-| Hear a rare live recital | **Concerts →** choose a reciter **→** select a recital | More than 250 concerts by 15 reciters, with the place and year where they are known. Most of them stream from the [Internet Archive](https://archive.org), which can take a few seconds to start. |
+| Hear what’s on air now | **Quran Radios → Cairo** | Join the live broadcast. Select **Today’s schedule** to see what’s on now and what follows, in Cairo time. |
+| Get a reminder for a program | **Today’s schedule →** the bell beside the program (on Mac) | Choose this time only or every time it is on. The reminder comes when the program starts. **My reminders** lists them all. |
+| Listen to one reciter continuously | **Quran Radios →** turn the dial to a reciter | The station starts at a random point and continues in Quran order. **New place** changes the starting point and keeps the same voice. |
+| Hear a rare live recital | **Quran Concerts →** choose a reciter **→** select a recital | More than 250 concerts by 15 reciters, with the place and year where they are known. Most of them stream from the [Internet Archive](https://archive.org), which can take a few seconds to start. |
 | Hear ibtihalat | **Ibtihalat →** choose a munshid **→** select one (on Mac) | Recordings by eight of the best-known munshids of Egyptian Radio. |
-| Start a particular surah from the beginning | **Mushafs →** choose a reciter **→** select a surah | You control the playback position and speed. Choose **Normal**, **1.25×** or **1.5×** in the player. |
+| Start a particular surah from the beginning | **Murattal Mushafs →** choose a reciter **→** select a surah | You control the playback position and speed. Choose **Normal**, **1.25×** or **1.5×** in the player. |
 
 **One click plays, the next click opens (on Mac).** Click a reciter once and his station starts. Click him again while it plays and his page opens, with all of his surahs, concerts or ibtihalat.
 
 ### Try it with Al-Fatihah
 
-1. Open **Mushafs** and choose **Al-Husary**. Use **Original edition** to narrow the list to original recordings.
+1. Open **Murattal Mushafs** and choose **Al-Husary**. Use **Original edition** to narrow the list to original recordings.
 2. Click **Al-Fatihah** in the surah list. Click the title in the bottom bar to open the full player.
 3. Click the **moon** and choose **At the end of the surah** to listen once. For a longer session, choose 15, 30, 45, 60 or 90 minutes.
 4. Click the **download arrow** beside Al-Fatihah. Once the download finishes, open **Library → Downloads → Al-Husary** to play it offline.
@@ -152,7 +169,7 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 <details>
 <summary><b>Why did the recitation start halfway through a surah?</b></summary>
 
-A reciter station works like a radio you’ve just tuned in to. To start at the first verse, open **Mushafs**, choose the reciter and click the surah title. The station button starts radio mode again.
+A reciter station works like a radio you’ve just tuned in to. To start at the first verse, open **Murattal Mushafs**, choose the reciter and click the surah title. The station button starts radio mode again.
 </details>
 
 <details>
