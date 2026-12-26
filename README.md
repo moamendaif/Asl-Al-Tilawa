@@ -47,7 +47,7 @@
 - **Program reminders.** Press the bell beside a program in the Cairo Radio schedule, and the app reminds you when it starts.
 - **A new home page.** Radios, Mushafs, concerts and ibtihalat, each in its own row, with today’s programs.
 
-These are in the Mac version now. They reach Windows with the next update on Microsoft Store.
+All of this is in version 1.29 for Mac and version 1.27 for Windows.
 
 ## Install
 
@@ -130,13 +130,13 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 | I want to… | Start here | What happens |
 |:---|:---|:---|
 | Hear what’s on air now | **Quran Radios → Cairo** | Join the live broadcast. Select **Today’s schedule** to see what’s on now and what follows, in Cairo time. |
-| Get a reminder for a program | **Today’s schedule →** the bell beside the program (on Mac) | Choose this time only or every time it is on. The reminder comes when the program starts. **My reminders** lists them all. |
+| Get a reminder for a program | **Today’s schedule →** the bell beside the program | Choose this time only or every time it is on. The reminder comes when the program starts. **My reminders** lists them all. |
 | Listen to one reciter continuously | **Quran Radios →** turn the dial to a reciter | The station starts at a random point and continues in Quran order. **New place** changes the starting point and keeps the same voice. |
 | Hear a rare live recital | **Quran Concerts →** choose a reciter **→** select a recital | More than 250 concerts by 15 reciters, with the place and year where they are known. Most of them stream from the [Internet Archive](https://archive.org), which can take a few seconds to start. |
-| Hear ibtihalat | **Ibtihalat →** choose a munshid **→** select one (on Mac) | Recordings by eight of the best-known munshids of Egyptian Radio. |
+| Hear ibtihalat | **Ibtihalat →** choose a munshid **→** select one | Recordings by eight of the best-known munshids of Egyptian Radio. |
 | Start a particular surah from the beginning | **Murattal Mushafs →** choose a reciter **→** select a surah | You control the playback position and speed. Choose **Normal**, **1.25×** or **1.5×** in the player. |
 
-**One click plays, the next click opens (on Mac).** Click a reciter once and his station starts. Click him again while it plays and his page opens, with all of his surahs, concerts or ibtihalat.
+**One click plays, the next click opens.** Click a reciter once and his station starts. Click him again while it plays and his page opens, with all of his surahs, concerts or ibtihalat.
 
 ### Try it with Al-Fatihah
 
@@ -155,13 +155,13 @@ New Windows versions come out on Microsoft Store only. Install the app from the 
 |:---|:---|:---|
 | Find a reciter or surah | <kbd>⌘</kbd> + <kbd>F</kbd> | <kbd>Ctrl</kbd> + <kbd>F</kbd> |
 | Play or pause | <kbd>Space</kbd> | <kbd>Space</kbd> outside search fields and buttons |
-| Start Cairo Radio | <kbd>⌘</kbd> + <kbd>L</kbd> | Select **Cairo** under **Radio** |
+| Start Cairo Radio | <kbd>⌘</kbd> + <kbd>L</kbd> | Select **Cairo** under **Quran Radios** |
 | Open the full player | <kbd>⇧</kbd> + <kbd>⌘</kbd> + <kbd>P</kbd> | Click the title in the bottom bar |
 | Close the full player | Click the down arrow | <kbd>Esc</kbd> |
-| Open Radio | <kbd>⌘</kbd> + <kbd>1</kbd> | Select **Radio** in the sidebar |
-| Browse reciters | <kbd>⌘</kbd> + <kbd>2</kbd> | Select **Mushafs** in the sidebar |
-| Browse concerts | <kbd>⌘</kbd> + <kbd>3</kbd> | Select **Concerts** in the sidebar, where your version has it |
-| Browse ibtihalat | <kbd>⌘</kbd> + <kbd>4</kbd> | Select **Ibtihalat** in the sidebar, where your version has it |
+| Open Radio | <kbd>⌘</kbd> + <kbd>1</kbd> | Select **Quran Radios** in the sidebar |
+| Browse reciters | <kbd>⌘</kbd> + <kbd>2</kbd> | Select **Murattal Mushafs** in the sidebar |
+| Browse concerts | <kbd>⌘</kbd> + <kbd>3</kbd> | Select **Quran Concerts** in the sidebar |
+| Browse ibtihalat | <kbd>⌘</kbd> + <kbd>4</kbd> | Select **Ibtihalat** in the sidebar |
 | Open your library | <kbd>⌘</kbd> + <kbd>5</kbd> | Select **Library** in the sidebar |
 
 ## FAQ
