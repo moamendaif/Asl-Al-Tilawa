@@ -35,7 +35,7 @@
   <img src="media/06-reminders.jpg" width="100%" alt="Press the bell beside a Cairo Radio program to be reminded once or every time it is on."><br>
   <img src="media/07-player.jpg" width="100%" alt="Listen to Al-Fatihah by Al-Husary at normal speed, 1.25× or 1.5×."><br>
   <img src="media/08-library.gif" width="100%" alt="Save Al-Fatihah and find it in your library for offline listening."><br>
-  <img src="media/09-platforms.jpg" width="100%" alt="Available now on Mac and Windows. The Mac version is on GitHub and the Windows version is on Microsoft Store.">
+  <img src="media/09-platforms.jpg" width="100%" alt="Available now on Mac, from GitHub, and Windows, from Microsoft Store. Coming soon to iPhone and Android.">
 </p>
 
 ## What’s new
