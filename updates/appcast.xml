@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>أصل التلاوة</title>
         <sparkle:bundleIdentifier>com.aslaltilawa.mac</sparkle:bundleIdentifier>
         <item>
-            <title>1.30</title>
-            <pubDate>Tue, 29 Dec 2026 12:04:16 +0300</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
+            <title>1.31</title>
+            <pubDate>Tue, 29 Dec 2026 14:06:17 +0300</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.31</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.30/asl-altilawa-mac-1.30.dmg" length="6759170" type="application/octet-stream" sparkle:edSignature="IY8KVvOsdQ/Ejw2smW9uoa4YUM54K7+/jYXFC75x+MOtIMC8ZfBdu8l1cgcuUWQv1X7ggPjeL+nEzt/OtPy7Dw=="></enclosure>
+            <enclosure url="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.31/asl-altilawa-mac-1.31.dmg" length="6898640" type="application/octet-stream" sparkle:edSignature="MSjQVdI8EtaOAJTaLOF0+DA3ItHyJgIKczoNWk5iJVlR3Jz0HnHj4TuoaWoR7qo8F3kTcFcczwZ078Z9y/7MBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VrH0UlMNt2y2bzMjkHb0HJem2cagCFjbxAp1/pIJ1DEvuiT8C9YYXFUuHgPgkpn7dsfSRUDp8KILiYtZruzBDg==
+edSignature: MDUpAVDo/BoRQVONzraofwR//u4/Jw+Gg0IyKsXGMPI9L52Pga0Ig7zPBda3efQ2cLwsak3L6tmB+jHo4NH7Dw==
 length: 1149
 -->
