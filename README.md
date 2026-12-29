@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.30/asl-altilawa-mac-1.30.dmg"><b>↓ Download for Mac</b></a> &nbsp; · &nbsp;
   <a href="https://apps.microsoft.com/detail/9NB6DBM5FPZS"><b>↓ Windows: get it from Microsoft Store</b></a>
 </p>
 <p align="center">
@@ -40,6 +40,7 @@
 
 ## What’s new
 
+- **Radios that keep playing.** New in 1.30 for Mac: if a source of Makkah or Madinah radio stops, the app switches to a backup by itself, and radio sources stay up to date without a new version.
 - **New icons.** Every reciter has a color and a pattern of their own. A red badge marks the five Mushafs in original editions.
 - **Murattal Mushafs.** 30 reciters, 18 of them new.
 - **Quran Concerts.** More than 250 rare live recitals by 15 reciters, in a section of their own.
@@ -47,11 +48,11 @@
 - **Program reminders.** Press the bell beside a program in the Cairo Radio schedule, and the app reminds you when it starts.
 - **A new home page.** Radios, Mushafs, concerts and ibtihalat, each in its own row, with today’s programs.
 
-All of this is in version 1.29 for Mac and version 1.27 for Windows.
+All of this is in version 1.30 for Mac. Version 1.27 for Windows has everything except the first item.
 
 ## Install
 
-**Mac: version 1.29.** It includes everything in [What’s new](#whats-new). If you have 1.23 or later, the update arrives automatically.
+**Mac: version 1.30.** It includes everything in [What’s new](#whats-new). If you have 1.23 or later, the update arrives automatically.
 
 **Windows: on Microsoft Store.** The Windows app is now published officially on [Microsoft Store](https://apps.microsoft.com/detail/9NB6DBM5FPZS), which installs it and keeps it up to date.
 
@@ -59,12 +60,12 @@ The installer contains the player. You choose which recordings to save on your c
 
 | Your computer | Where to get it |
 |:---|:---|
-| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg) (6.7 MB) |
+| Mac with Apple silicon or Intel, macOS 15 or later | [**Download for Mac**](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.30/asl-altilawa-mac-1.30.dmg) (6.8 MB) |
 | Windows PC, Intel, AMD or Arm (64-bit) | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9NB6DBM5FPZS) |
 
 ### Mac
 
-1. Download **[asl-altilawa-mac-1.29.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.29/asl-altilawa-mac-1.29.dmg)** and open it.
+1. Download **[asl-altilawa-mac-1.30.dmg](https://github.com/moamendaif/Asl-Al-Tilawa/releases/download/v1.30/asl-altilawa-mac-1.30.dmg)** and open it.
 2. Drag **أصل التلاوة** onto the **Applications** folder, then eject the disk image.
 3. Open **Applications** and double-click **أصل التلاوة**.
 
@@ -208,10 +209,10 @@ You can listen without an account. Favorites, listening time and downloaded audi
 Open the folder containing your download in Terminal and run this line:
 
 ```sh
-shasum -a 256 asl-altilawa-mac-1.29.dmg
+shasum -a 256 asl-altilawa-mac-1.30.dmg
 ```
 
-Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.29](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.29). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
+Compare the full result with the **SHA-256** entry for the same filename on the [release page for 1.30](https://github.com/moamendaif/Asl-Al-Tilawa/releases/tag/v1.30). Letter case doesn’t matter. If the values differ, don’t open the file. A match confirms you have the published file. It doesn’t verify the publisher’s identity.
 </details>
 
 ## Updates and removal
